@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0070-climbing-stairs/) | Easy |
+| [0268-missing-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0268-missing-number/) | Easy |
 | [0507-perfect-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0509-fibonacci-number/) | Easy |
 | [2235-add-two-integers](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2235-add-two-integers/) | Easy |
@@ -16,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0035-search-insert-position/) | Easy |
+| [0268-missing-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0268-missing-number/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1528-shuffle-string](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1528-shuffle-string/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
@@ -43,11 +45,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0268-missing-number/) | Easy |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2706-buy-two-chocolates/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0268-missing-number/) | Easy |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -57,6 +61,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0035-search-insert-position/) | Easy |
+| [0268-missing-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0268-missing-number/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -70,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0191-number-of-1-bits/) | Easy |
+| [0268-missing-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0268-missing-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
