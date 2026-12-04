@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0035-search-insert-position/) | Easy |
 | [0268-missing-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0268-missing-number/) | Easy |
+| [0643-maximum-average-subarray-i](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1528-shuffle-string](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1528-shuffle-string/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
@@ -91,4 +92,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0509-fibonacci-number/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
