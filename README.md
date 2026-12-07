@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1816-truncate-sentence](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1816-truncate-sentence/) | Easy |
+| [2129-capitalize-the-title](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2129-capitalize-the-title/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
