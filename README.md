@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1528-shuffle-string](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1528-shuffle-string/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1816-truncate-sentence](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1816-truncate-sentence/) | Easy |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2706-buy-two-chocolates/) | Easy |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/3000-maximum-area-of-longest-diagonal-rectangle/) | Easy |
@@ -37,11 +38,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1816-truncate-sentence](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1816-truncate-sentence/) | Easy |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2129-capitalize-the-title](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2129-capitalize-the-title/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
