@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2235-add-two-integers](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2235-add-two-integers/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2544-alternating-digit-sum/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
+| [2864-maximum-odd-binary-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -42,6 +43,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2129-capitalize-the-title](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2129-capitalize-the-title/) | Easy |
+| [2864-maximum-odd-binary-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2864-maximum-odd-binary-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -51,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2706-buy-two-chocolates](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2706-buy-two-chocolates/) | Easy |
+| [2864-maximum-odd-binary-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2864-maximum-odd-binary-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
