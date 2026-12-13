@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1816-truncate-sentence](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1816-truncate-sentence/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2129-capitalize-the-title](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2129-capitalize-the-title/) | Easy |
