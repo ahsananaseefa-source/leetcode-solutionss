@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0002-add-two-numbers/) | Medium |
 | [0070-climbing-stairs](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0070-climbing-stairs/) | Easy |
 | [0268-missing-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0268-missing-number/) | Easy |
 | [0507-perfect-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0507-perfect-number/) | Easy |
@@ -97,6 +98,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0002-add-two-numbers/) | Medium |
 | [0509-fibonacci-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
@@ -107,4 +109,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0643-maximum-average-subarray-i/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
