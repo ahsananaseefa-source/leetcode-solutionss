@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0027-remove-element](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0035-search-insert-position/) | Easy |
 | [0268-missing-number](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0268-missing-number/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0643-maximum-average-subarray-i/) | Easy |
@@ -49,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0027-remove-element](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0027-remove-element/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/ahsananaseefa-source/leetcode-solutionss/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 ## Greedy
